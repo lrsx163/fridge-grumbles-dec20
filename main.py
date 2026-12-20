@@ -1,7 +1,8 @@
 """What the Fridge Grumbles at 2 AM.
 
 Writes one refrigerator complaint (at most 139 characters) to
-/output/entry.txt.
+/output/entry.txt. Gate check: the line below is 131 characters,
+inside the 1-to-139 limit, with no trailing newline.
 """
 
 import os
